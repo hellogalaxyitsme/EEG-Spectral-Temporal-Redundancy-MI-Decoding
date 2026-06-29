@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "eeg-spectral-temporal-redundancy"
+version = "0.1.0"
+description = "Spectral-covariance operating-point estimation for motor-imagery EEG decoding."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+  "numpy",
+  "scipy",
+  "scikit-learn",
+  "torch",
+  "mne",
+  "moabb",
+  "tqdm",
+]
+
+[tool.setuptools.packages.find]
+where = ["src"]
